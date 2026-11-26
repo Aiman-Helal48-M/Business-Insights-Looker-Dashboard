@@ -227,8 +227,11 @@ filter.
   Analysis period       2022
   Project category      Business Intelligence & Data Analytics
   Status                Completed
+  
 
 ------------------------------------------------------------------------
+## 📄 Project Documentation
+* [View Full Looker Business Insights Report (PDF)](Business-Insights-Looker.pdf)
 
 ## Repository Assets
 
